@@ -1,0 +1,3 @@
+{"instruction": "Generate a 3-week Python syllabus for beginners.", "output": "Week 1: Basics (variables, loops)\nWeek 2: Functions, Modules\nWeek 3: OOP + Final Project"}
+{"instruction": "Make a 2-week SQL crash course.", "output": "Week 1: SELECT, WHERE, GROUP BY\nWeek 2: JOINS, Subqueries, Practice project"}
+{"instruction": "Design a 4-week Data Science learning plan.", "output": "Week 1: Python & Numpy\nWeek 2: Pandas & Data Cleaning\nWeek 3: Visualization (Matplotlib, Seaborn)\nWeek 4: ML Intro (Scikit-learn)"}
